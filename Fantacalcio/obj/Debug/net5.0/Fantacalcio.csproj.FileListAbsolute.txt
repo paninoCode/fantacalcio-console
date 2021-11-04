@@ -1,0 +1,16 @@
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\Fantacalcio.exe
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\Fantacalcio.deps.json
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\Fantacalcio.runtimeconfig.json
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\Fantacalcio.runtimeconfig.dev.json
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\Fantacalcio.dll
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\ref\Fantacalcio.dll
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\bin\Debug\net5.0\Fantacalcio.pdb
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.csprojAssemblyReference.cache
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.AssemblyInfoInputs.cache
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.AssemblyInfo.cs
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.csproj.CoreCompileInputs.cache
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.dll
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\ref\Fantacalcio.dll
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.pdb
+C:\Users\alex\source\repos\Fantacalcio\Fantacalcio\obj\Debug\net5.0\Fantacalcio.genruntimeconfig.cache
