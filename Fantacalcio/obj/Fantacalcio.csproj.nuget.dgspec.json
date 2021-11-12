@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\alex\\source\\repos\\Fantacalcio\\Fantacalcio\\Fantacalcio.csproj": {}
+    "C:\\Users\\alex\\source\\repos\\Fantacalcio\\fantacalcio\\Fantacalcio.csproj": {}
   },
   "projects": {
-    "C:\\Users\\alex\\source\\repos\\Fantacalcio\\Fantacalcio\\Fantacalcio.csproj": {
+    "C:\\Users\\alex\\source\\repos\\Fantacalcio\\fantacalcio\\Fantacalcio.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\alex\\source\\repos\\Fantacalcio\\Fantacalcio\\Fantacalcio.csproj",
+        "projectUniqueName": "C:\\Users\\alex\\source\\repos\\Fantacalcio\\fantacalcio\\Fantacalcio.csproj",
         "projectName": "Fantacalcio",
-        "projectPath": "C:\\Users\\alex\\source\\repos\\Fantacalcio\\Fantacalcio\\Fantacalcio.csproj",
+        "projectPath": "C:\\Users\\alex\\source\\repos\\Fantacalcio\\fantacalcio\\Fantacalcio.csproj",
         "packagesPath": "C:\\Users\\alex\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\alex\\source\\repos\\Fantacalcio\\Fantacalcio\\obj\\",
+        "outputPath": "C:\\Users\\alex\\source\\repos\\Fantacalcio\\fantacalcio\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\alex\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -54,7 +54,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.202\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.403\\RuntimeIdentifierGraph.json"
         }
       }
     }
